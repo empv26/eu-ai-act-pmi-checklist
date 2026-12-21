@@ -1,0 +1,4 @@
+department,role_group,authorized_tools,training_module,completion_date,participants_count,verification_method,next_refresher_date,owner
+Leadership,Directors & Department Heads,Approved company AI tools & governance dashboard,AI Act roles + risk boundaries + ROI/governance criteria,2026-11-15,4,Workshop attendance + signed policy ack,2027-11-15,Operations Lead
+Sales & Admin,Account Managers & Back-office,Business LLM workspace (no-training tier),Prompt hygiene + confidentiality + mandatory quote/email review,2026-12-02,8,Practical exercises + checklist sign-off,2027-06-02,Sales Manager
+Technical Office,Engineers & Project Managers,Local RAG assistant + documentation tools,Source citation verification + abstention checks + version control,2026-12-10,6,Live case review on real technical manuals,2027-06-10,Technical Director
